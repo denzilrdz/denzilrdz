@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://denzilrdz.qzz.io/?ref=github-readme"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-denzilrdz.qzz.io-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://denzilrdz.qzz.io/?ref=gh-readme"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-denzilrdz.qzz.io-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/denzil-rodrigues-08abb8151/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
 
