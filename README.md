@@ -1,35 +1,82 @@
-### Hi, I'm Denzil 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Denzil Rodrigues: Lead Software Engineer, full-stack and AI agents, Bangalore, India" src="assets/header-dark.svg" width="100%">
+</picture>
 
-Lead software engineer in Bangalore. I build full-stack products and AI agent systems at work,
-and small, well-tested hardware and self-hosting projects in my spare time.
+<p align="center">
+  <a href="https://denzilrdz.qzz.io/?ref=github-readme"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-denzilrdz.qzz.io-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/denzil-rodrigues-08abb8151/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+</p>
 
-- **Day job:** React front-end architecture, FastAPI back ends, and LLM agents (LangChain,
-  LangGraph, RAG, semantic caching with Redis).
-- **Before that:** real-time IoT data pipelines on AWS, Azure and Kafka; services deployed to
-  EKS through CI/CD.
-- **Side projects:** embedded C++ on the ESP32, self-hosted services, and Docker-based homelab tooling.
+## About me
 
-Most of my professional work lives in private repositories; the projects below are my own.
+I lead front-end and AI engineering on product teams, and I like owning a feature end to end:
+from the React screen, through the FastAPI service, to the agent behind it.
 
-#### Featured projects
+- 🧠 **Now:** AI agent systems (LangGraph, RAG, semantic caching on Redis) and the React + FastAPI products around them
+- 🏗️ **Before:** real-time IoT data pipelines on AWS, Azure and Kafka, shipped to Kubernetes through CI/CD
+- 🔧 **For fun:** hardware and self-hosted tools, built and released like production software
+- 🔒 Most of my day-job code is private: the projects below are my own
 
-| Project                                                               | What it is                                                                                                                                                 | Stack                   |
-| --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| [**esp32-s3-adblock**](https://github.com/denzilrdz/esp32-s3-adblock) | Network-wide ad and tracker blocker on a $10 microcontroller: 900k-domain blocklist, encrypted DNS (DoT/DoH), OTA updates with rollback, browser installer | C++17, ESP-IDF, mbedTLS |
-| [**echo-tunes**](https://github.com/denzilrdz/echo-tunes)             | Self-hosted Alexa skill that plays YouTube Music on an Echo: one Docker container, no cloud account                                                        | Python, FastAPI, Docker |
-| [**images-compare**](https://github.com/denzilrdz/images-compare)     | Python package on [PyPI](https://pypi.org/project/images-compare/) for threshold-based image comparison in visual regression tests                         | Python                  |
+## Featured projects
 
-#### How I work
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/denzilrdz/esp32-s3-adblock">🛡️ esp32-s3-adblock</a></h3>
+      Network-wide ad and tracker blocker on a $10 microcontroller. Blocks 900k domains for every
+      device on the LAN, forwards the rest over encrypted DNS, updates itself over the air with rollback.
+      <br><br>
+      <a href="https://github.com/denzilrdz/esp32-s3-adblock/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/denzilrdz/esp32-s3-adblock?style=flat-square&color=3fb950"></a>
+      <a href="https://github.com/denzilrdz/esp32-s3-adblock/releases"><img alt="Release" src="https://img.shields.io/github/v/release/denzilrdz/esp32-s3-adblock?style=flat-square"></a>
+      <img alt="C++17" src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/denzilrdz/echo-tunes">🎵 echo-tunes</a></h3>
+      Self-hosted Alexa skill that plays YouTube Music on an Echo. One Docker container on any
+      server, with a dashboard and Prometheus metrics: no cloud account needed.
+      <br><br>
+      <a href="https://github.com/denzilrdz/echo-tunes/releases"><img alt="Release" src="https://img.shields.io/github/v/release/denzilrdz/echo-tunes?style=flat-square"></a>
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+      <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/denzilrdz/images-compare">🖼️ images-compare</a></h3>
+      Python package for threshold-based image comparison, built for visual regression tests.
+      <br><br>
+      <a href="https://pypi.org/project/images-compare/"><img alt="PyPI" src="https://img.shields.io/pypi/v/images-compare?style=flat-square&logo=pypi&logoColor=white"></a>
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+    </td>
+  </tr>
+</table>
 
-Tests first (native unit tests, pytest), CI on every push, signed commits and releases,
-security reviews as a checklist, and READMEs that tell you how to run things.
+## Tech stack
 
-#### Tech I use most
+<p>
+  <img alt="Languages and frameworks" src="https://skillicons.dev/icons?i=ts,py,cpp,react,nextjs,tailwind,fastapi,flask,nodejs&perline=9">
+  <br>
+  <img alt="Data, cloud and ops" src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kafka,aws,gcp,azure,docker,kubernetes&perline=9">
+</p>
 
-**Languages:** TypeScript, Python, C++ · **Front end:** React, Next.js, Tailwind ·
-**Back end:** FastAPI, Flask, Node.js · **AI:** LangChain, LangGraph, MCP ·
-**Data:** PostgreSQL, MongoDB, Redis · **Cloud and ops:** AWS, GCP, Azure, Docker, Kubernetes, GitHub Actions
+**AI:** LangChain · LangGraph · RAG · Model Context Protocol · Ollama · Hugging Face
 
-#### Find me
+## How I build
 
-[Portfolio](https://denzilrdz.qzz.io) · [LinkedIn](https://www.linkedin.com/in/denzil-rodrigues-08abb8151/)
+- ✅ **Tests first:** unit tests, fakes behind interfaces, coverage in CI
+- 🔁 **Automated:** CI on every push, pinned dependencies, signed commits and releases
+- 🔐 **Secure by default:** security checklists, least-privilege CI, no secrets in code
+- 📖 **Documented:** a README that gets you running in five minutes
+
+<details>
+<summary><b>📜 Certifications</b></summary>
+<br>
+
+- **Anthropic:** Building with the Claude API · Model Context Protocol (intro and advanced) · Agent skills · Subagents · AI capabilities and limitations
+- **AWS:** Cloud Practitioner (Cloud Quest) · Going Cloud-Native
+- **Google Cloud:** Core Infrastructure fundamentals
+
+</details>
