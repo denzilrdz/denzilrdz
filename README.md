@@ -60,9 +60,11 @@ from the React screen, through the FastAPI service, to the agent behind it.
   <img alt="Languages and frameworks" src="https://skillicons.dev/icons?i=ts,py,cpp,react,nextjs,tailwind,fastapi,flask,nodejs&perline=9">
   <br>
   <img alt="Data, cloud and ops" src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kafka,aws,gcp,azure,docker,kubernetes&perline=9">
+  <br>
+  <img alt="AI: LangChain, Claude, Model Context Protocol, Ollama, Hugging Face" src="https://go-skill-icons.vercel.app/api/icons?i=langchain,claude,mcp,ollama,huggingface&perline=9">
 </p>
 
-**AI:** LangChain · LangGraph · RAG · Model Context Protocol · Ollama · Hugging Face
+**AI:** LangChain · LangGraph · RAG · Claude · Model Context Protocol · Ollama · Hugging Face
 
 ## How I build
 
