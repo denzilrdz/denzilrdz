@@ -17,7 +17,7 @@
   <g class="m" font-size="17">
     <text x="36" y="76" class="line l1"><tspan fill="#3fb950">~ $</tspan><tspan fill="#e6edf3"> whoami</tspan></text>
     <text x="36" y="118" class="line l2" font-size="34" font-weight="700"><tspan fill="#8b949e">&lt;</tspan><tspan fill="#e6edf3">Denzil Rodrigues</tspan><tspan fill="#8b949e">/&gt;</tspan></text>
-    <text x="36" y="154" class="line l3"><tspan fill="#58a6ff">Lead Software Engineer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#e6edf3">full-stack &amp; AI agents</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#e6edf3">Bangalore, India</tspan></text>
-    <text x="36" y="206" class="line l4"><tspan fill="#3fb950">~ $</tspan><tspan fill="#e6edf3"> ls ./building</tspan><tspan fill="#8b949e">  →  </tspan><tspan fill="#d2a8ff">ai-agents  web-apps  hardware  self-hosted</tspan><tspan class="cursor" fill="#e6edf3"> ▋</tspan></text>
+    <text x="36" y="154" class="line l3"><tspan fill="#58a6ff">Lead Software Engineer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#e6edf3">Full-stack &amp; AI agents</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#e6edf3">Bangalore, India</tspan></text>
+    <text x="36" y="206" class="line l4"><tspan fill="#3fb950">~ $</tspan><tspan fill="#e6edf3"> ls ./building</tspan><tspan fill="#8b949e">  →  </tspan><tspan fill="#d2a8ff">ai-agents  web-apps  IoT  self-hosted</tspan><tspan class="cursor" fill="#e6edf3"> ▋</tspan></text>
   </g>
 </svg>
