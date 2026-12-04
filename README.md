@@ -16,7 +16,7 @@ from the React screen, through the FastAPI service, to the agent behind it.
 
 - 🧠 **Now:** AI agent systems (LangGraph, RAG, semantic caching on Redis) and the React + FastAPI products around them
 - 🏗️ **Before:** real-time IoT data pipelines on AWS, Azure and Kafka, shipped to Kubernetes through CI/CD
-- 🔧 **For fun:** hardware and self-hosted tools, built and released like production software
+- 🔧 **For fun:** IoT and self-hosted tools, built and released like production software
 - 🔒 Most of my day-job code is private: the projects below are my own
 
 ## Featured projects
