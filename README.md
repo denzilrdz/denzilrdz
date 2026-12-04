@@ -61,10 +61,10 @@ from the React screen, through the FastAPI service, to the agent behind it.
   <br>
   <img alt="Data, cloud and ops" src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kafka,aws,gcp,azure,docker,kubernetes&perline=9">
   <br>
-  <img alt="AI: LangChain, Claude, Model Context Protocol, Ollama, Hugging Face" src="https://go-skill-icons.vercel.app/api/icons?i=langchain,claude,mcp,ollama,huggingface&perline=9">
+  <img alt="AI: Claude, OpenAI, Gemini, LangChain, Model Context Protocol, Ollama, Hugging Face, Claude Code, GitHub Copilot" src="https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,gemini,langchain,mcp,ollama,huggingface,claudecode,githubcopilot&perline=9">
 </p>
 
-**AI:** LangChain · LangGraph · RAG · Claude · Model Context Protocol · Ollama · Hugging Face
+**AI:** Claude · OpenAI · Gemini · LangChain · LangGraph · RAG · RedisVL · Model Context Protocol · Ollama · Hugging Face · Claude Code · GitHub Copilot
 
 ## How I build
 
