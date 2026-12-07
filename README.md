@@ -30,6 +30,8 @@ from the React screen, through the FastAPI service, to the agent behind it.
       <br><br>
       <a href="https://github.com/denzilrdz/esp32-s3-adblock/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/denzilrdz/esp32-s3-adblock?style=flat-square&color=3fb950"></a>
       <a href="https://github.com/denzilrdz/esp32-s3-adblock/releases"><img alt="Release" src="https://img.shields.io/github/v/release/denzilrdz/esp32-s3-adblock?style=flat-square"></a>
+      <a href="https://scorecard.dev/viewer/?uri=github.com/denzilrdz/esp32-s3-adblock"><img alt="OpenSSF Scorecard" src="https://img.shields.io/ossf-scorecard/github.com/denzilrdz/esp32-s3-adblock?style=flat-square&label=openssf%20scorecard"></a>
+      <a href="https://www.bestpractices.dev/projects/17652"><img alt="OpenSSF Best Practices" src="https://img.shields.io/cii/level/17652?style=flat-square&label=openssf%20best%20practices"></a>
       <img alt="C++17" src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white">
     </td>
     <td width="50%" valign="top">
@@ -38,6 +40,8 @@ from the React screen, through the FastAPI service, to the agent behind it.
       server, with a dashboard and Prometheus metrics: no cloud account needed.
       <br><br>
       <a href="https://github.com/denzilrdz/echo-tunes/releases"><img alt="Release" src="https://img.shields.io/github/v/release/denzilrdz/echo-tunes?style=flat-square"></a>
+      <a href="https://scorecard.dev/viewer/?uri=github.com/denzilrdz/echo-tunes"><img alt="OpenSSF Scorecard" src="https://img.shields.io/ossf-scorecard/github.com/denzilrdz/echo-tunes?style=flat-square&label=openssf%20scorecard"></a>
+      <a href="https://www.bestpractices.dev/projects/17653"><img alt="OpenSSF Best Practices" src="https://img.shields.io/cii/level/17653?style=flat-square&label=openssf%20best%20practices"></a>
       <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
       <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
       <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
@@ -71,6 +75,8 @@ from the React screen, through the FastAPI service, to the agent behind it.
 - ✅ **Tests first:** unit tests, fakes behind interfaces, coverage in CI
 - 🔁 **Automated:** CI on every push, pinned dependencies, signed commits and releases
 - 🔐 **Secure by default:** security checklists, least-privilege CI, no secrets in code
+- 🛡️ **Verified:** fuzzing, CodeQL on every change, signed releases with build provenance, and the
+  OpenSSF Best Practices badge on my projects
 - 📖 **Documented:** a README that gets you running in five minutes
 
 <details>
